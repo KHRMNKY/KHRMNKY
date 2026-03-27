@@ -1,7 +1,5 @@
 ## About me!
 
-Hello! I'm Kahraman,
-
 I'm interested in building ML / Deep Learning systems. For building these systems, I have learned several libraries such as PyTorch, NumPy, Pandas and Python as language. In addition, I have deployed all of my projects into production environment on VPS servers. That means I did not just leave my projects in development — also I worked with Docker, server systems and backend technologies as well. I always try to learn new things and build them into production from development.
 
 ### Languages
@@ -14,6 +12,15 @@ I'm interested in building ML / Deep Learning systems. For building these system
 [![Scikit-Learn](https://img.shields.io/badge/-Scikit--Learn-000?&logo=scikit-learn&logoColor=f79231)](https://scikit-learn.org)
 [![NumPy](https://img.shields.io/badge/-NumPy-000?&logo=numpy&logoColor=013243)](https://numpy.org)
 [![Pandas](https://img.shields.io/badge/-Pandas-000?&logo=pandas)](https://pandas.pydata.org)
+
+### Databases
+
+[![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-000?&logo=postgresql&logoColor=336791)](https://www.postgresql.org)
+[![MongoDB](https://img.shields.io/badge/-MongoDB-000?&logo=mongodb&logoColor=47A248)](https://www.mongodb.com)
+
+### Backend Technologies
+
+[![FastAPI](https://img.shields.io/badge/-FastAPI-000?&logo=fastapi&logoColor=009688)](https://fastapi.tiangolo.com)
 
 ### Technologies
 
